@@ -1,0 +1,1 @@
+This wiki will contain notes from lectures, lab writeups, and other writeups pertaining to the class SEC-250 Network security.
