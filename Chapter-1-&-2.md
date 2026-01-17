@@ -1,5 +1,5 @@
 ## Chapter 1
-*Due to the primary source of breaches being employees or the end user cybersecurity is the delicate balance between convenience and security.
+* Due to the primary source of breaches being employees or the end user cybersecurity is the delicate balance between convenience and security.
 *It takes someone with extensive business and technical prowess to perform effective risk mitigation.
 *Years of struggle and progress within an organization can be wiped away in an instant from a significant cyber attack.
 *Complete security of a computer system is impossible, there will always be variables outside of your control. This is why incident response protocols are important.
